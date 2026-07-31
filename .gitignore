@@ -1,0 +1,6 @@
+dados/
+resultados/*.csv
+resultados/*.txt
+resultados/*.json
+__pycache__/
+*.pyc
