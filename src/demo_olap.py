@@ -1,7 +1,7 @@
 """
 Demonstracao interativa das operacoes OLAP sobre o Data Warehouse.
 
-Script pensado para a apresentacao: executa, uma a uma, as operacoes classicas
+Script pensado para a demonstração: executa, uma a uma, as operacoes classicas
 de analise multidimensional descritas em Chaudhuri e Dayal (1997), imprimindo
 o resultado no terminal. Cada operacao e precedida da explicacao do que esta
 sendo feito no cubo.

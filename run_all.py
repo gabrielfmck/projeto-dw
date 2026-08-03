@@ -47,7 +47,7 @@ def main():
     print("=" * 72)
     print(f"  Banco de dados : {BANCO}")
     print(f"  Resultados     : {DIR_RESULTADOS}")
-    print("\n  Para a demonstracao de operacoes OLAP na apresentacao:")
+    print("\n  Para a demonstracao de operacoes OLAP:")
     print("      python src/demo_olap.py --pausa")
     return 0
 
